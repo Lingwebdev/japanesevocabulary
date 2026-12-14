@@ -1,0 +1,410 @@
+{
+  "vocabulary": [
+    {
+      "Kanji": "中国人",
+      "Hiragana": "ちゅうごくじん",
+      "Romaji": "chuugokujin",
+      "Meaning": "Chinese person",
+      "Sound": "中国人.mp3"
+    },
+    {
+      "Kanji": "日本人",
+      "Hiragana": "にほんじん",
+      "Romaji": "nihonjin",
+      "Meaning": "Japanese person",
+      "Sound": "日本人.mp3"
+    },
+    {
+      "Kanji": "韓国人",
+      "Hiragana": "かんこくじん",
+      "Romaji": "kankokujin",
+      "Meaning": "Korean person",
+      "Sound": "韓国人.mp3"
+    },
+    {
+      "Kanji": "アメリカじん",
+      "Hiragana": "あめりかじん",
+      "Romaji": "amerikajin",
+      "Meaning": "American person",
+      "Sound": "アメリカじん.mp3"
+    },
+    {
+      "Kanji": "フランスじん",
+      "Hiragana": "ふらんすじん",
+      "Romaji": "furansujin",
+      "Meaning": "French person",
+      "Sound": "フランスじん.mp3"
+    },
+    {
+      "Kanji": "学生",
+      "Hiragana": "がくせい",
+      "Romaji": "gakusei",
+      "Meaning": "student",
+      "Sound": "学生.mp3"
+    },
+    {
+      "Kanji": "先生",
+      "Hiragana": "せんせい",
+      "Romaji": "sensei",
+      "Meaning": "teacher",
+      "Sound": "先生.mp3"
+    },
+    {
+      "Kanji": "留学生",
+      "Hiragana": "りゅうがくせい",
+      "Romaji": "ryuugakusei",
+      "Meaning": "international student",
+      "Sound": "留学生.mp3"
+    },
+    {
+      "Kanji": "教授",
+      "Hiragana": "きょうじゅ",
+      "Romaji": "kyouju",
+      "Meaning": "professor",
+      "Sound": "教授.mp3"
+    },
+    {
+      "Kanji": "社員",
+      "Hiragana": "しゃいん",
+      "Romaji": "shain",
+      "Meaning": "company employee",
+      "Sound": "社員.mp3"
+    },
+    {
+      "Kanji": "会社員",
+      "Hiragana": "かいしゃいん",
+      "Romaji": "kaishain",
+      "Meaning": "office worker; company employee",
+      "Sound": "会社員.mp3"
+    },
+    {
+      "Kanji": "店員",
+      "Hiragana": "てんいん",
+      "Romaji": "tenin",
+      "Meaning": "shop assistant; store clerk",
+      "Sound": "店員.mp3"
+    },
+    {
+      "Kanji": "研修生",
+      "Hiragana": "けんしゅうせい",
+      "Romaji": "kenshuusei",
+      "Meaning": "trainee",
+      "Sound": "研修生.mp3"
+    },
+    {
+      "Kanji": "企業",
+      "Hiragana": "きぎょう",
+      "Romaji": "kigyou",
+      "Meaning": "enterprise; company",
+      "Sound": "企業.mp3"
+    },
+    {
+      "Kanji": "父",
+      "Hiragana": "ちち",
+      "Romaji": "chichi",
+      "Meaning": "father",
+      "Sound": "父.mp3"
+    },
+    {
+      "Kanji": "課長",
+      "Hiragana": "かちょう",
+      "Romaji": "kachou",
+      "Meaning": "section chief; manager",
+      "Sound": "課長.mp3"
+    },
+    {
+      "Kanji": "社長",
+      "Hiragana": "しゃちょう",
+      "Romaji": "shachou",
+      "Meaning": "company president",
+      "Sound": "社長.mp3"
+    },
+    {
+      "Kanji": "出迎え",
+      "Hiragana": "でむかえ",
+      "Romaji": "demukae",
+      "Meaning": "迎迎; greeting someone on arrival",
+      "Sound": "出迎え.mp3"
+    },
+    {
+      "Kanji": "あの人",
+      "Hiragana": "あのひと",
+      "Romaji": "ano hito",
+      "Meaning": "that person",
+      "Sound": "あの人.mp3"
+    },
+    {
+      "Kanji": "私",
+      "Hiragana": "わたし",
+      "Romaji": "watashi",
+      "Meaning": "I; me",
+      "Sound": "私.mp3"
+    },
+    {
+      "Kanji": "あなた",
+      "Hiragana": "あなた",
+      "Romaji": "anata",
+      "Meaning": "you",
+      "Sound": "あなた.mp3"
+    },
+    {
+      "Kanji": "どうも",
+      "Hiragana": "どうも",
+      "Romaji": "doumo",
+      "Meaning": "very; thanks (depending on context)",
+      "Sound": "どうも.mp3"
+    },
+    {
+      "Kanji": "李秀麗",
+      "Hiragana": "りしゅうれい",
+      "Romaji": "ri shuurei",
+      "Meaning": "Li Xiuli (person's name)",
+      "Sound": "李秀麗.mp3"
+    },
+    {
+      "Kanji": "王",
+      "Hiragana": "おう",
+      "Romaji": "ou",
+      "Meaning": "Wang (surname)",
+      "Sound": "王.mp3"
+    },
+    {
+      "Kanji": "張",
+      "Hiragana": "ちょう",
+      "Romaji": "chou",
+      "Meaning": "Zhang (surname)",
+      "Sound": "張.mp3"
+    },
+    {
+      "Kanji": "森健太郎",
+      "Hiragana": "もりけんたろう",
+      "Romaji": "mori kentarou",
+      "Meaning": "Mori Kentaro (person's name)",
+      "Sound": "森健太郎.mp3"
+    },
+    {
+      "Kanji": "林",
+      "Hiragana": "はやし",
+      "Romaji": "hayashi",
+      "Meaning": "Hayashi (surname)",
+      "Sound": "林.mp3"
+    },
+    {
+      "Kanji": "小野緑",
+      "Hiragana": "おのみどり",
+      "Romaji": "ono midori",
+      "Meaning": "Ono Midori (person's name)",
+      "Sound": "小野緑.mp3"
+    },
+    {
+      "Kanji": "吉田",
+      "Hiragana": "よしだ",
+      "Romaji": "yoshida",
+      "Meaning": "Yoshida (surname)",
+      "Sound": "吉田.mp3"
+    },
+    {
+      "Kanji": "田中",
+      "Hiragana": "たなか",
+      "Romaji": "tanaka",
+      "Meaning": "Tanaka (surname)",
+      "Sound": "田中.mp3"
+    },
+    {
+      "Kanji": "中村",
+      "Hiragana": "なかむら",
+      "Romaji": "nakamura",
+      "Meaning": "Nakamura (surname)",
+      "Sound": "中村.mp3"
+    },
+    {
+      "Kanji": "太郎",
+      "Hiragana": "たろう",
+      "Romaji": "tarou",
+      "Meaning": "Taro (male given name)",
+      "Sound": "太郎.mp3"
+    },
+    {
+      "Kanji": "金",
+      "Hiragana": "きむ",
+      "Romaji": "kimu",
+      "Meaning": "Kim (surname)",
+      "Sound": "金.mp3"
+    },
+    {
+      "Kanji": "デュポン",
+      "Hiragana": "でゅぽん",
+      "Romaji": "dyupon",
+      "Meaning": "Dupont (surname)",
+      "Sound": "デュポン.mp3"
+    },
+    {
+      "Kanji": "スミス",
+      "Hiragana": "すみす",
+      "Romaji": "sumisu",
+      "Meaning": "Smith (surname)",
+      "Sound": "スミス.mp3"
+    },
+    {
+      "Kanji": "ジョンソン",
+      "Hiragana": "じょんそん",
+      "Romaji": "jonson",
+      "Meaning": "Johnson (surname)",
+      "Sound": "ジョンソン.mp3"
+    },
+    {
+      "Kanji": "中国",
+      "Hiragana": "ちゅうごく",
+      "Romaji": "chuugoku",
+      "Meaning": "China",
+      "Sound": "中国.mp3"
+    },
+    {
+      "Kanji": "東京大学",
+      "Hiragana": "とうきょうだいがく",
+      "Romaji": "toukyou daigaku",
+      "Meaning": "University of Tokyo",
+      "Sound": "東京大学.mp3"
+    },
+    {
+      "Kanji": "北京大学",
+      "Hiragana": "ぺきんだいがく",
+      "Romaji": "pekin daigaku",
+      "Meaning": "Peking University",
+      "Sound": "北京大学.mp3"
+    },
+    {
+      "Kanji": "日中企画",
+      "Hiragana": "にっちゅうきかく",
+      "Romaji": "nicchuu kikaku",
+      "Meaning": "Japan-China Planning (fictional company name in the textbook)",
+      "Sound": "日中企画.mp3"
+    },
+    {
+      "Kanji": "北京旅行社",
+      "Hiragana": "ぺきんりょこうしゃ",
+      "Romaji": "pekin ryokousha",
+      "Meaning": "Beijing Travel Agency (fictional company name in the textbook)",
+      "Sound": "北京旅行社.mp3"
+    },
+    {
+      "Kanji": "日中商事",
+      "Hiragana": "にっちゅうしょうじ",
+      "Romaji": "nicchuu shouji",
+      "Meaning": "Japan-China Trading Company (fictional company name in the textbook)",
+      "Sound": "日中商事.mp3"
+    },
+    {
+      "Kanji": "はい",
+      "Hiragana": "はい",
+      "Romaji": "hai",
+      "Meaning": "yes",
+      "Sound": "はい.mp3"
+    },
+    {
+      "Kanji": "いいえ",
+      "Hiragana": "いいえ",
+      "Romaji": "iie",
+      "Meaning": "no",
+      "Sound": "いいえ.mp3"
+    },
+    {
+      "Kanji": "あっ",
+      "Hiragana": "あっ",
+      "Romaji": "a'",
+      "Meaning": "ah; oh",
+      "Sound": "あっ.mp3"
+    },
+    {
+      "Kanji": "こんにちは",
+      "Hiragana": "こんにちは",
+      "Romaji": "konnichiwa",
+      "Meaning": "hello; good afternoon",
+      "Sound": "こんにちは.mp3"
+    },
+    {
+      "Kanji": "すみません",
+      "Hiragana": "すみません",
+      "Romaji": "sumimasen",
+      "Meaning": "excuse me; sorry",
+      "Sound": "すみません.mp3"
+    },
+    {
+      "Kanji": "どうぞ",
+      "Hiragana": "どうぞ",
+      "Romaji": "douzo",
+      "Meaning": "please; go ahead",
+      "Sound": "どうぞ.mp3"
+    },
+    {
+      "Kanji": "よろしくおねがいします",
+      "Hiragana": "よろしくおねがいします",
+      "Romaji": "yoroshiku onegaishimasu",
+      "Meaning": "Please treat me kindly; nice to meet you",
+      "Sound": "よろしくおねがいします.mp3"
+    },
+    {
+      "Kanji": "はじめまして",
+      "Hiragana": "はじめまして",
+      "Romaji": "hajimemashite",
+      "Meaning": "How do you do?; nice to meet you",
+      "Sound": "はじめまして.mp3"
+    },
+    {
+      "Kanji": "こちらこそ",
+      "Hiragana": "こちらこそ",
+      "Romaji": "kochira koso",
+      "Meaning": "Likewise; the pleasure is mine",
+      "Sound": "こちらこそ.mp3"
+    },
+    {
+      "Kanji": "そうです",
+      "Hiragana": "そうです",
+      "Romaji": "sou desu",
+      "Meaning": "That's right; yes, it is",
+      "Sound": "そうです.mp3"
+    },
+    {
+      "Kanji": "ちがいます",
+      "Hiragana": "ちがいます",
+      "Romaji": "chigaimasu",
+      "Meaning": "That's wrong; no, it isn't",
+      "Sound": "ちがいます.mp3"
+    },
+    {
+      "Kanji": "わかりません",
+      "Hiragana": "わかりません",
+      "Romaji": "wakarimasen",
+      "Meaning": "I don't understand; I don't know",
+      "Sound": "わかりません.mp3"
+    },
+    {
+      "Kanji": "どうもすみません",
+      "Hiragana": "どうもすみません",
+      "Romaji": "doumo sumimasen",
+      "Meaning": "I'm very sorry; thank you very much (context-dependent)",
+      "Sound": "どうもすみません.mp3"
+    },
+    {
+      "Kanji": "さん",
+      "Hiragana": "さん",
+      "Romaji": "san",
+      "Meaning": "polite name suffix",
+      "Sound": "さん.mp3"
+    },
+    {
+      "Kanji": "ちゃん",
+      "Hiragana": "ちゃん",
+      "Romaji": "chan",
+      "Meaning": "affectionate name suffix",
+      "Sound": "ちゃん.mp3"
+    },
+    {
+      "Kanji": "君",
+      "Hiragana": "くん",
+      "Romaji": "kun",
+      "Meaning": "familiar name suffix, often used for boys or junior males",
+      "Sound": "君.mp3"
+    }
+  ]
+}

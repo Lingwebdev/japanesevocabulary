@@ -1,0 +1,1 @@
+Place your pronunciation audio files in this folder.\nThe filenames must match the Sound values in japanese_vocabulary.json, for example:\n中国人.mp3\n日本人.mp3\n韓国人.mp3\n
